@@ -9,6 +9,7 @@
   },
   "homepage": "https://nexus.datamaker.io",
   "repository": "https://github.com/datamaker-kr/nexus-agent-plugin",
+  "license": "MIT",
   "keywords": ["nexus", "data", "ontology", "sql", "apps"],
   "mcpServers": {
     "nexus": {
