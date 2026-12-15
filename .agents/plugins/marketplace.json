@@ -5,7 +5,7 @@
   },
   "plugins": [
     {
-      "name": "nexus",
+      "name": "datamaker-nexus",
       "source": {
         "source": "local",
         "path": "./agent-plugin"

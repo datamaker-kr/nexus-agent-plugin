@@ -33,11 +33,11 @@ The plugin connects to that one Nexus installation. For another installation, ad
 
    ```sh
    claude plugin marketplace add datamaker-kr/nexus-agent-plugin
-   claude plugin install nexus@datamaker
+   claude plugin install datamaker-nexus@datamaker
    ```
 
 2. Start Claude Code and run `/mcp`.
-3. Select `plugin:nexus:nexus`, then select **Authenticate**. Your browser opens the Nexus approval page.
+3. Select `plugin:datamaker-nexus:nexus`, then select **Authenticate**. Your browser opens the Nexus approval page.
 
 ## Install the plugin in Codex
 
@@ -45,7 +45,7 @@ The plugin connects to that one Nexus installation. For another installation, ad
 
    ```sh
    codex plugin marketplace add datamaker-kr/nexus-agent-plugin
-   codex plugin add nexus@datamaker
+   codex plugin add datamaker-nexus@datamaker
    ```
 
 2. Run `codex mcp login nexus`. Your browser opens the Nexus approval page.

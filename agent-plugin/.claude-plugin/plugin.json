@@ -1,6 +1,6 @@
 {
-  "name": "nexus",
-  "displayName": "Nexus",
+  "name": "datamaker-nexus",
+  "displayName": "Datamaker Nexus",
   "version": "0.1.0",
   "description": "Query data, read the ontology, and build Apps in a Nexus workspace with your own account.",
   "author": {
