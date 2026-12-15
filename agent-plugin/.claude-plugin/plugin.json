@@ -1,0 +1,19 @@
+{
+  "name": "nexus",
+  "displayName": "Nexus",
+  "version": "0.1.0",
+  "description": "Query data, read the ontology, and build Apps in a Nexus workspace with your own account.",
+  "author": {
+    "name": "Datamaker",
+    "url": "https://www.datamaker.io/"
+  },
+  "homepage": "https://nexus.datamaker.io",
+  "repository": "https://github.com/datamaker-kr/nexus-agent-plugin",
+  "keywords": ["nexus", "data", "ontology", "sql", "apps"],
+  "mcpServers": {
+    "nexus": {
+      "type": "http",
+      "url": "https://nexus.datamaker.io/mcp"
+    }
+  }
+}

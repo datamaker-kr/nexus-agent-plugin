@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "nexus",
+  "version": "0.1.0",
+  "description": "Query data, read the ontology, and build Apps in a Nexus workspace with your own account.",
+  "author": {
+    "name": "Datamaker",
+    "url": "https://www.datamaker.io/"
+  },
+  "homepage": "https://nexus.datamaker.io",
+  "repository": "https://github.com/datamaker-kr/nexus-agent-plugin",
+  "keywords": ["nexus", "data", "ontology", "sql", "apps"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Nexus",
+        "shortDescription": "Data, ontology, and Apps",
+        "longDescription": "Nexus is a data and AI application platform. This plugin connects to Nexus with your own account. You can ask about tables and files, run SQL, read the ontology and its objects, and build or change an App in Studio. Nexus applies your permissions to every call.",
+        "developerName": "Datamaker",
+        "category": "Productivity",
+        "capabilities": ["Read", "Write"],
+        "websiteURL": "https://nexus.datamaker.io",
+        "defaultPrompt": [
+          "Which tables does my Nexus workspace have, and what does each one hold?",
+          "Show the object types of this catalog's ontology and how they link."
+        ]
+      }
+    }
+  }
+}

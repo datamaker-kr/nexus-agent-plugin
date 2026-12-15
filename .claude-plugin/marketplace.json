@@ -1,0 +1,14 @@
+{
+  "name": "datamaker",
+  "owner": {
+    "name": "Datamaker"
+  },
+  "description": "Plugins that connect an AI agent to Nexus.",
+  "plugins": [
+    {
+      "name": "nexus",
+      "source": "./agent-plugin",
+      "description": "Query data, read the ontology, and build Apps in a Nexus workspace with your own account."
+    }
+  ]
+}
