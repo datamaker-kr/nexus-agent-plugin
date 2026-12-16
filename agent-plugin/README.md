@@ -7,6 +7,7 @@ With the plugin, you can ask your agent to do these tasks:
 - Find catalogs, tables, and files, and describe what a table holds.
 - Run SQL and summarize the result.
 - Read an ontology: its object types, its objects, and the links between them.
+- Choose a model runtime, create a model endpoint, and send it a request to try it. Creating and calling an endpoint needs a connection at the **Read and write** level or higher.
 - Build, change, preview, and deploy an App in Studio. This task needs a connection at the **Full access** level.
 
 ## What the plugin does on your computer
